@@ -14,7 +14,7 @@ and spatial statistics, and browsing STDF/ATDF/CSV/JSON/Parquet test results.
 </picture>
 
 **📣 [What's New](https://wafertools.github.io/whats-new/)** — a curated, plain-language
-timeline of new capabilities across both projects.
+timeline of new capabilities across the projects.
 
 ## Which one do you want?
 
@@ -39,17 +39,24 @@ doesn't read, or behaviour it doesn't offer — you can always start with tsmap 
 integrate later.
 [Docs](https://wafertools.github.io/wafermap/) · [Quick Start](https://wafertools.github.io/wafermap/quickstart/) · [npm](https://www.npmjs.com/package/@wafertools/wafermap)
 
+**Have an STDF or ATDF file to check or repair? → [stdf-tools](https://github.com/wafertools/stdf-tools)**
+
+Inspects a file, repairs incomplete or invalid ones with a report of every problem, converts
+between STDF and ATDF, exports CSV tables, and splits or merges lots. A browser page where
+files stay on your computer, a desktop app and a command line program.
+[Open in the browser](https://wafertools.github.io/stdf-tools/) · [Releases](https://github.com/wafertools/stdf-tools/releases) · [User guide](https://wafertools.github.io/stdf-tools/help.html)
+
 ## Why these exist
 
-Both are written by **Paul Robins**, who has spent over 30 years building test data
+All three are written by **Paul Robins**, who has spent over 30 years building test data
 analysis software: wafer map and chart viewers, and the platforms they were built on.
 A lot of that work leaned on free software, and these projects are some of it going back
-the other way. Both are MIT licensed.
+the other way. All are MIT licensed.
 [More →](https://wafertools.github.io/)
 
 ## Support
 
-Both projects are free, open-source and MIT-licensed, and will stay that way. If they save
+The projects are free, open-source and MIT-licensed, and will stay that way. If they save
 you time, you can support them through [GitHub Sponsors](https://github.com/sponsors/wafertools)
 or [Ko-fi](https://ko-fi.com/wafertools). If your company relies on them, please consider
 sponsoring them monthly: [how to support wafertools](https://wafertools.github.io/support/).
@@ -62,4 +69,4 @@ Bug reports and sample files help just as much.
 
 Questions or ideas? Use [GitHub
 Discussions](https://github.com/wafertools/.github/discussions) — open to anyone using
-either project.
+these projects.

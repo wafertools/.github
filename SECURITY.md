@@ -4,7 +4,7 @@ Applies to every repository in the [wafertools](https://github.com/wafertools) o
 
 ## Supported versions
 
-Both projects are pre-1.0 and ship fixes forward only: the **latest published version** is
+The projects are pre-1.0 and ship fixes forward only: the **latest published version** is
 the supported one. There are no backported patch branches.
 
 | Project | Supported |
@@ -12,6 +12,7 @@ the supported one. There are no backported patch branches.
 | [`@wafertools/wafermap`](https://www.npmjs.com/package/@wafertools/wafermap) | Latest `0.x` release |
 | [`@wafertools/testdata-parser`](https://www.npmjs.com/package/@wafertools/testdata-parser) | Latest `0.x` release |
 | [tsmap](https://github.com/wafertools/tsmap/releases) | Latest release |
+| [stdf-tools](https://github.com/wafertools/stdf-tools/releases) | Latest release |
 
 ## Reporting a vulnerability
 

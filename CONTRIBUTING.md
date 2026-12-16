@@ -2,14 +2,14 @@
 
 This file covers every repository in the [wafertools](https://github.com/wafertools)
 organisation: [wafermap](https://github.com/wafertools/wafermap),
-[tsmap](https://github.com/wafertools/tsmap), and the
+[tsmap](https://github.com/wafertools/tsmap), [stdf-tools](https://github.com/wafertools/stdf-tools), and the
 [docs site](https://github.com/wafertools/wafertools.github.io).
 
 ## Before you open anything
 
 **Questions, ideas, and "is this the right way to do X?"** belong in
-[Discussions](https://github.com/wafertools/.github/discussions) — one space shared by both
-projects, since most questions turn out to span them.
+[Discussions](https://github.com/wafertools/.github/discussions) — one space shared by the
+projects, since many questions turn out to span them.
 
 **Bugs** belong in the issue tracker of the repository where the bug appears. If you are not
 sure whether a rendering problem is tsmap's or wafermap's, file it against tsmap and it will
